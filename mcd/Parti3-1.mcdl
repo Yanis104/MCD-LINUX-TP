@@ -1,0 +1,68 @@
+{
+  "Nom": "Parti3-1",
+  "Version": 1,
+  "Entites": [
+    {
+      "Id": "a2d37fcd-acd6-45be-b803-88c13ecf3dc4",
+      "Nom": "COMMANDE",
+      "X": 210,
+      "Y": 190,
+      "Attributs": [
+        {
+          "Nom": "numbon",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": true
+        },
+        {
+          "Nom": "date",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": false
+        }
+      ]
+    },
+    {
+      "Id": "a5aec320-99cc-4597-b13b-a7526a50c069",
+      "Nom": "CLIENT",
+      "X": 690,
+      "Y": 190,
+      "Attributs": [
+        {
+          "Nom": "codcli",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": true
+        },
+        {
+          "Nom": "nomcli",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": false
+        },
+        {
+          "Nom": "adresse",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": false
+        }
+      ]
+    }
+  ],
+  "Associations": [
+    {
+      "Pattes": [
+        {
+          "EntiteId": "a2d37fcd-acd6-45be-b803-88c13ecf3dc4",
+          "Cardinalite": "1,1",
+          "Role": ""
+        },
+        {
+          "EntiteId": "a5aec320-99cc-4597-b13b-a7526a50c069",
+          "Cardinalite": "1,n",
+          "Role": ""
+        }
+      ],
+      "Id": "1f68cfcf-b32a-4e7d-aa92-63e3de46141a",
+      "Nom": "PASSER",
+      "X": 450,
+      "Y": 190,
+      "Attributs": []
+    }
+  ]
+}
